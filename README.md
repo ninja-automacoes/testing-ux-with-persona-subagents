@@ -1,6 +1,6 @@
-# Testing UX with Persona Subagents
+# Dumb Army — Testing UX with Persona Subagents
 
-> Find where users' brains stall — by simulating a crowd of them at once.
+> Send in an army of dumb (but real) users and watch where their brains stall.
 
 A reusable [agent skill](https://docs.claude.com/en/docs/claude-code/skills) that stress-tests whether an interface or copy is **easy to understand** ("burro-first" / low cognitive load). It fans out a fleet of **persona subagents** — dumb, lazy, skeptical, but always inside your *real audience* — lets each react in character to the **actual rendered screen**, and aggregates their reactions into a ranked, evidence-backed problem list.
 
@@ -71,14 +71,14 @@ This is a personal/portable skill — drop the folder into your agent's skills d
 **Claude Code**
 
 ```bash
-git clone https://github.com/ninja-automacoes/testing-ux-with-persona-subagents.git \
+git clone https://github.com/ninja-automacoes/dumb-army.git \
   ~/.claude/skills/testing-ux-with-persona-subagents
 ```
 
 **Codex / other agents**
 
 ```bash
-git clone https://github.com/ninja-automacoes/testing-ux-with-persona-subagents.git \
+git clone https://github.com/ninja-automacoes/dumb-army.git \
   ~/.agents/skills/testing-ux-with-persona-subagents
 ```
 
